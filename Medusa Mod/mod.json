@@ -6,7 +6,7 @@
 	"contact" : "https://forum.vcmi.eu/t/how-to-open-def-sprites/6174/124",
 	"modType" : "Interface",
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"changelog" : {
 		"1.0 (2024.02.28)" : [
